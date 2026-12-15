@@ -1,0 +1,13 @@
+{
+  "name": "BOSS MAN — The Student Voice",
+  "short_name": "BOSS MAN",
+  "description": "Student information, academic resources, services and opportunities.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
