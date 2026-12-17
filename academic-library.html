@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOSS MAN | Academic Library</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#080808;
+  color:#fff;
+}
+header{
+  background:#111;
+  border-bottom:2px solid #d4af37;
+  padding:22px 16px;
+  text-align:center;
+}
+.logo{font-size:25px;color:#d4af37;font-weight:bold}
+header p{margin:7px 0 0;color:#ddd;font-size:13px}
+main{max-width:850px;margin:auto;padding:22px 16px}
+h1{color:#e4c45b;text-align:center;font-size:26px}
+.intro{text-align:center;color:#ccc;line-height:1.6}
+.search{
+  width:100%;padding:14px;margin:22px 0;
+  border:1px solid #d4af37;border-radius:8px;
+  background:#171717;color:white;font-size:16px;
+}
+.card{
+  background:#151515;border:1px solid #806b2c;
+  border-radius:12px;padding:19px;margin:14px 0;
+}
+.card h2{color:#e4c45b;margin:0 0 9px}
+.card p{color:#ccc;line-height:1.5}
+a.btn{
+  display:inline-block;background:#d4af37;color:#111;
+  padding:12px 17px;border-radius:7px;
+  text-decoration:none;font-weight:bold;
+}
+.note{
+  color:#ccc;background:#171717;padding:15px;
+  border-left:3px solid #d4af37;line-height:1.6;
+  border-radius:5px;margin-top:20px;
+}
+footer{text-align:center;padding:25px;color:#aaa;font-size:13px}
+footer strong{color:#d4af37}
+.back{color:#e4c45b;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">👑 BOSS MAN</div>
+  <p>THE STUDENT VOICE 🗣️</p>
+</header>
+
+<main>
+  <h1>📚 BOSS MAN ACADEMIC LIBRARY</h1>
+  <p class="intro">
+    Your academic resource centre.
+    Access available FUNAAB AQFM lecture materials
+    and past questions in one place.
+  </p>
+
+  <input class="search" id="search"
+    type="text" placeholder="Search your level...">
+
+  <div id="levels">
+
+    <div class="card">
+      <h2>BOSS MAN – 100 LEVEL</h2>
+      <p>Access the 100 Level AQFM academic folder.</p>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://drive.google.com/drive/folders/13sQhkO6xulzya8p-0nH7zwjj-hCg1mxo">
+      Open 100 Level Resources
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>BOSS MAN – 200 LEVEL</h2>
+      <p>Access the 200 Level AQFM academic folder.</p>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://drive.google.com/drive/folders/13sQhkO6xulzya8p-0nH7zwjj-hCg1mxo">
+      Open 200 Level Resources
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>BOSS MAN – 300 LEVEL</h2>
+      <p>Access the 300 Level AQFM academic folder.</p>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://drive.google.com/drive/folders/13sQhkO6xulzya8p-0nH7zwjj-hCg1mxo">
+      Open 300 Level Resources
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>BOSS MAN – 400 LEVEL</h2>
+      <p>Choose the 400 Level folder inside the AQFM library.</p>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://drive.google.com/drive/folders/13sQhkO6xulzya8p-0nH7zwjj-hCg1mxo">
+      Open 400 Level Resources
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>BOSS MAN – 500 LEVEL</h2>
+      <p>Choose the 500 Level folder inside the AQFM library.</p>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://drive.google.com/drive/folders/13sQhkO6xulzya8p-0nH7zwjj-hCg1mxo">
+      Open 500 Level Resources
+      </a>
+    </div>
+
+  </div>
+
+  <div class="note">
+    <strong>BOSS MAN NOTICE:</strong>
+    All level buttons currently open the main AQFM e-library.
+    Select your level inside Google Drive. Access depends on
+    the sharing permissions of the original folder.
+  </div>
+
+  <div class="card">
+    <h2>BOSS MAN – OTHER DEPARTMENTS</h2>
+    <p>More departments and academic resources will be added in future updates.</p>
+  </div>
+
+  <p><a class="back" href="./index.html">← Back to BOSS MAN Home</a></p>
+</main>
+
+<footer>
+  <strong>BOSS MAN THE STUDENT VOICE 🗣️</strong>
+  <p>Inform • Educate • Empower</p>
+</footer>
+
+<script>
+document.getElementById("search").addEventListener("input", function(){
+  const term = this.value.toLowerCase();
+  document.querySelectorAll("#levels .card").forEach(function(card){
+    card.style.display = card.innerText.toLowerCase().includes(term)
+      ? "block" : "none";
+  });
+});
+</script>
+
+</body>
+</html>
